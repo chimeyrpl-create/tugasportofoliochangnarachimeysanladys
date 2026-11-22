@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -10,18 +11,27 @@
 
     <nav>
         <h1>Chang Nara Chimey Sanladys</h1>
+
         <ul>
             <li><a href="index.html">Beranda</a></li>
             <li><a href="proyek.html">Proyek</a></li>
             <li><a href="kontak.html">Kontak</a></li>
             <li><a href="kalkulator.html">Kalkulator</a></li>
         </ul>
+
+        <!-- Tombol Mode Gelap -->
+        <button type="button" id="tombol-tema" class="tombol-tema">
+            Mode Gelap
+        </button>
     </nav>
 
     <main>
         <div class="card">
             <h2>Kalkulator Nilai</h2>
-            <p class="deskripsi">Masukkan nilai tugas, UTS, dan UAS, lalu tekan tombol Hitung.</p>
+
+            <p class="deskripsi">
+                Masukkan nilai tugas, UTS, dan UAS, lalu tekan tombol Hitung.
+            </p>
 
             <div class="input-group">
                 <label for="tugas">Nilai tugas</label>
@@ -38,17 +48,30 @@
                 <input type="number" id="pas" min="0" max="100">
             </div>
 
-            <button id="btnHitung" onclick="hitungNilai()">Hitung</button>
+            <button id="btnHitung" type="button" onclick="hitungNilai()">
+                Hitung
+            </button>
 
             <p id="hasil"></p>
         </div>
     </main>
 
     <footer>
-        <p>Kontak: <a href="mailto:chimeyrpl@gmail.com">chimeyrpl@gmail.com</a> |
-            <a href="https://github.com/chimeyrpl-create" target="_blank">GitHub</a> |
-            <a href="https://youtube.com/@changnara09?si=5zUnjG6dfMdZkvKN" target="_blank">YouTube</a></p>
-        <p>© 2026 Chang Nara Chimey Sanladys. Dibuat dengan semangat sambil belajar di Kelas Industri UBIG.</p>
+        <p>
+            Kontak:
+            <a href="mailto:chimeyrpl@gmail.com">chimeyrpl@gmail.com</a> |
+            <a href="https://github.com/chimeyrpl-create"
+               target="_blank"
+               rel="noopener noreferrer">GitHub</a> |
+            <a href="https://youtube.com/@changnara09?si=5zUnjG6dfMdZkvKN"
+               target="_blank"
+               rel="noopener noreferrer">YouTube</a>
+        </p>
+
+        <p>
+            © 2026 Chang Nara Chimey Sanladys.
+            Dibuat dengan semangat sambil belajar di Kelas Industri UBIG.
+        </p>
     </footer>
 
     <script src="kalkulator.js"></script>

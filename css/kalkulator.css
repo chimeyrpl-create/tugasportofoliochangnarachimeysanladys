@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -10,6 +11,7 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 /* Navbar */
@@ -20,6 +22,7 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 20px;
 }
 
 nav h1 {
@@ -39,6 +42,26 @@ nav ul li a {
     font-size: 0.9rem;
 }
 
+nav ul li a:hover {
+    color: white;
+}
+
+/* Tombol Mode Gelap */
+.tombol-tema {
+    background-color: #334155;
+    color: white;
+    border: 1px solid #64748b;
+    padding: 9px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    margin-bottom: 0;
+}
+
+.tombol-tema:hover {
+    background-color: #475569;
+}
+
 /* Main */
 main {
     flex: 1;
@@ -56,6 +79,7 @@ main {
     padding: 40px;
     border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s, color 0.3s;
 }
 
 .card h2 {
@@ -128,4 +152,69 @@ footer {
 footer a {
     color: #cbd5e1;
     text-decoration: underline;
+}
+
+/* =================================
+   MODE GELAP
+================================= */
+
+body.gelap {
+    background-color: #0f172a;
+    color: #f1f5f9;
+}
+
+body.gelap .card {
+    background-color: #1e293b;
+    color: #f1f5f9;
+}
+
+body.gelap .card h2 {
+    color: #93c5fd;
+}
+
+body.gelap .card p.deskripsi {
+    color: #cbd5e1;
+}
+
+body.gelap .input-group label {
+    color: #e2e8f0;
+}
+
+body.gelap .input-group input {
+    background-color: #334155;
+    color: white;
+    border-color: #64748b;
+}
+
+body.gelap #hasil {
+    color: #f1f5f9;
+}
+
+body.gelap footer {
+    background-color: #020617;
+}
+
+body.gelap nav {
+    background-color: #020617;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        padding: 25px;
+    }
+
+    .input-group input {
+        width: 100%;
+    }
 }

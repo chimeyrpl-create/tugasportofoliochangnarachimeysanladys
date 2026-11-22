@@ -1,3 +1,4 @@
+
 function hitungNilai() {
     let tugas = document.getElementById("tugas").value;
     let pts = document.getElementById("pts").value;
@@ -21,10 +22,11 @@ function hitungNilai() {
         return;
     }
 
-    // Bobot: Tugas 30%, UTS 30%, UAS 40% (ubah sesuai kebutuhan)
+    // Bobot nilai
     let nilaiAkhir = (tugas * 0.3) + (pts * 0.3) + (pas * 0.4);
 
     let grade;
+
     if (nilaiAkhir >= 85) {
         grade = "A";
     } else if (nilaiAkhir >= 75) {
@@ -40,4 +42,25 @@ function hitungNilai() {
     document.getElementById("hasil").innerHTML =
         "Nilai akhir: <strong>" + nilaiAkhir.toFixed(2) + "</strong>" +
         " | Grade: <strong>" + grade + "</strong>";
+}
+
+
+// =================================
+// FITUR MODE GELAP DAN MODE TERANG
+// =================================
+
+const tombolTema = document.getElementById("tombol-tema");
+
+if (tombolTema) {
+    tombolTema.addEventListener("click", function () {
+
+        document.body.classList.toggle("gelap");
+
+        if (document.body.classList.contains("gelap")) {
+            tombolTema.textContent = "Mode Terang";
+        } else {
+            tombolTema.textContent = "Mode Gelap";
+        }
+
+    });
 }

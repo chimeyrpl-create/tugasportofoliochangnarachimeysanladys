@@ -1,3 +1,4 @@
+
 // JavaScript Chang Nara Chimey Sanladys
 // Dipasang di ketiga halaman dengan defer
 
@@ -65,12 +66,28 @@ if (tombolTema) {
 
 const kotakPesan = document.querySelector("#pesan");
 const hitungKarakter = document.querySelector("#hitung-karakter.hampir-penuh");
+const tombolKosongkan = document.querySelector("#tombol-kosongkan");
 
 if (kotakPesan && hitungKarakter) {
+
+  // Menghitung jumlah karakter saat mengetik
   kotakPesan.addEventListener("input", () => {
     hitungKarakter.textContent =
       `${kotakPesan.value.length}/300 karakter`;
   });
+
+  // Tombol untuk mengosongkan pesan
+  if (tombolKosongkan) {
+    tombolKosongkan.addEventListener("click", () => {
+      kotakPesan.value = "";
+
+      // Mengembalikan hitungan karakter ke nol
+      hitungKarakter.textContent = "0/300 karakter";
+
+      // Mengembalikan kursor ke kolom pesan
+      kotakPesan.focus();
+    });
+  }
 }
 
 
